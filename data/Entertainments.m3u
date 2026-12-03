@@ -42,9 +42,10 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Plus_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1116" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Plus.png" group-title="Entertainment",Star Plus
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f7bbfeaf9f7f4cada833072e21ed0000:d67f3522fb5a4b1d96daba62990a214e,0a4848a703bef347aa5759fd3e2c8b80:1ceaff4a27b7d5e70b7f4358c7548210,cc18a560604c4318c24dda7723cb1ef0:1c11d56dcc9da1f1dfb7f5ccd10cda47
-https://livetv.hotstar.com/mp1/gec-india-1540068289/6479fde4af2c441087fba8aa8a6b7b65/index.mpd?start=2026-12-01T18%3A01%3A28|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796256014~acl=%2f*~id=970ed3228aee30f5aab9997c803980c3~data=hdntl~hmac=521264b6b3b9ee988b25d1f579c4c66dbd2dd29f172a75ab7274ba7ea48189c8
+#EXTVLCOPT:http-user-agent=GmaxHub
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796263851~exp=1796285451~acl=/bpk-tv/Star_Plus_BTS/WDVLive/*~hmac=6ab5e8cf43d93d20ba6ec91c5d582a07026a18a5143ac79870ddd42667746c20
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796263851~exp=1796285451~acl=/bpk-tv/Star_Plus_BTS/WDVLive/*~hmac=6ab5e8cf43d93d20ba6ec91c5d582a07026a18a5143ac79870ddd42667746c20","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Plus_BTS/WDVLive/index.mpd
 #EXTINF:-1 tvg-name="Colors Digital" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/108/1782291760108-h.jpg" group-title="Entertainment", Colors Digital
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -207,7 +208,12 @@ https://onekey.virey40690.workers.dev/mpd/1136
 #EXTVLCOPT:http-user-agent=Virat
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1154" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_2.png" group-title="Movies",Star Gold 2
-https://vt-ip.vodep39240327.workers.dev/455.m3u8
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#EXTVLCOPT:http-user-agent=GmaxHub
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796263849~exp=1796285449~acl=/bpk-tv/Star_Gold_2_BTS/WDVLive/*~hmac=1967760f0bd5c0bfcac45b47663ea563d3c63f1c001c73e9d5588070391817e7
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796263849~exp=1796285449~acl=/bpk-tv/Star_Gold_2_BTS/WDVLive/*~hmac=1967760f0bd5c0bfcac45b47663ea563d3c63f1c001c73e9d5588070391817e7","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_2_BTS/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1763" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsCineplexBollywood.png" group-title="Movies",Colors Cineplex Bollywood
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://sonyliv.yashnemade12250.workers.dev/key/1763
