@@ -35,7 +35,7 @@ from concurrent.futures import ThreadPoolExecutor
 import requests
 
 SOURCES = [
-"https://raw.githubusercontent.com/sportlive18/sportlink-update/refs/heads/main/Combined.m3u",
+"https://raw.githubusercontent.com/omnixmain/willow-event/refs/heads/main/fhd_auto.m3u",
     "https://raw.githubusercontent.com/sportlive18/sportlink-update/refs/heads/main/tstar.m3u",
     "https://raw.githubusercontent.com/Neeraj-Kumar07/Indian-IPTV-App/refs/heads/master/data/temp.m3u",
     "https://raw.githubusercontent.com/sportlive18/sportlink-update/refs/heads/main/zio.m3u",
