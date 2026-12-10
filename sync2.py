@@ -24,7 +24,8 @@ from sync import attr, display_name, norm_name, parse, url_of, app_can_play, MIN
 # ------------------------------------------------------------
 # SETTINGS
 # ------------------------------------------------------------
-FORCE_SOURCE = "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/digital.m3u"        # <- put your ONE source playlist raw URL here
+FORCE_SOURCE = "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/vzy.m3u"
+# "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/digital.m3u"        # <- put your ONE source playlist raw URL here
 
 # Channels to update. Write each name the way it appears in your playlist
 # ("| Gmax", spaces and capitals don't matter). Example:
@@ -36,7 +37,7 @@ FORCE_CHANNELS = [
     "Star Sports Khel Digital", "Star Sports 1 Digital", "Star Sports 2 Digital", "Star Sports 2 Hindi Digital",
     "Star Sports 1 Hindi Digital", "Star Sports 3 Digital", "Star Sports Select 1 Digital", "Star Sports Select 2 Digital",
     "ESPN 1 AFRICA LIVE", "Star Sports Select HD2", "Star Sports Hindi 1", "Star Sports 2",
-    "Star Sports Select HD1", "Star Sports 1",
+    "Star Sports Select HD1", "Star Sports 1","Zee TV HD","&Pictures HD","&Tv HD","Zee Action","Zee Anmol Cinema","Zee Cinema HD","Zee Classic"
 
     # Entertainment
     "Savdhaan India: Crime 24/7", "Colors HD", "Colors Rishtey", "Colors Infinity HD",
