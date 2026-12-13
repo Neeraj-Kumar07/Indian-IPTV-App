@@ -24,7 +24,7 @@ from sync import attr, display_name, norm_name, parse, url_of, app_can_play, MIN
 # ------------------------------------------------------------
 # SETTINGS
 # ------------------------------------------------------------
-FORCE_SOURCE = "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/vzy.m3u"
+FORCE_SOURCE = "https://raw.githubusercontent.com/Diljan707/new/d0d00b67b9c6280a5bc499334caac9b34745f3a1/jio.m3u"
 # "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/digital.m3u"        # <- put your ONE source playlist raw URL here
 
 # Channels to update. Write each name the way it appears in your playlist
