@@ -40,6 +40,7 @@ import requests
 SOURCES = [
     "https://raw.githubusercontent.com/Diljan707/new/refs/heads/main/master_playlist.m3u",
     "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/jioplaylist.m3u",
+    "https://raw.githubusercontent.com/Babuperumana/IN_IptV/refs/heads/main/jtvplus3.m3u",
     "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/jtv_my.txt",
     "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/worl.txt",
     "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/world.m3u",
