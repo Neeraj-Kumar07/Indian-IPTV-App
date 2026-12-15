@@ -81,6 +81,7 @@ MINE = "data/Entertainments.m3u"
 # An empty list is fine. Spaces, capitals, "| Gmax" and "(...)" are ignored.
 ALIASES = [
     ["Sony Entertainment Television HD", "SET HD"],
+    ["Sony Entertainment Television", "SET"],
     ["Sony Sports 3 Hindi", "Sony Ten 3 Hindi"],
     ["Sony Sports 3 Hindi HD", "Sony Ten 3 HD Hindi"],
     # ["Sony Sports 1", "Sony Ten 1"],
