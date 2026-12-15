@@ -1,4 +1,3 @@
-
 """
 Keeps data/Entertainments.m3u working.
 
@@ -11,12 +10,16 @@ For every channel in Entertainments.m3u:
      3. my display name == source tvg-name
      4. my tvg-name     == source display name
      5. same tvg-id (only if the name is similar AND the quality tag matches)
+   Each step is tried with the name itself first, then with its ALIASES.
    HD and non-HD are different channels: "DD National" only gets "DD National"
    links, "DD National HD" only gets "DD National HD" links.
 3. No verified working link anywhere AND my link is confirmed dead ->
    automatically take the best UNVERIFIED link (HTTP 401/403/451 on this machine,
    best match first, then newest token expiry).
    If my own link is only "unverifiable" (not confirmed dead) -> keep it untouched.
+4. If the same channel appears several times in my file and several copies are
+   dead, every dead copy gets a link. Distinct links are preferred; if the source
+   has fewer links than I have copies, the best link is reused.
 
 Run on a machine in India with ffmpeg installed.
 """
@@ -34,29 +37,36 @@ from concurrent.futures import ThreadPoolExecutor
 
 import requests
 
-SOURCES = ["https://raw.githubusercontent.com/Diljan707/new/refs/heads/main/master_playlist.m3u",
-"https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/jioplaylist.m3u",
-"https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/jtv_my.txt",
-"https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/worl.txt",
-"https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/world.m3u",
-"https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/world.txt"
-"https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/Sport_S3.m3u",
-"https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S1.m3u",
-"https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S10.m3u",
-"https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S4.m3u",
-"https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/Sport_S3.m3u",
-"https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/Pocket_TV.m3u",
-"https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S13.m3u",
-"https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S4.m3u",
-"https://raw.githubusercontent.com/Krishanuk009/IndTv/refs/heads/main/jtvplus3.m3u",
-"https://raw.githubusercontent.com/Krishanuk009/IndTv/refs/heads/main/playlist.m3u",
-"https://raw.githubusercontent.com/Krishanuk009/IndTv/refs/heads/main/jtvplus3.m3u",
-"https://raw.githubusercontent.com/Diljan707/new/refs/heads/main/jio.m3u",
-"https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/vzy.m3u",
-
+SOURCES = [
+    "https://raw.githubusercontent.com/Diljan707/new/refs/heads/main/master_playlist.m3u",
+    "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/jioplaylist.m3u",
+    "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/jtv_my.txt",
+    "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/worl.txt",
+    "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/world.m3u",
+    "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/world.txt",
+    "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/Sport_S3.m3u",
+    "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S1.m3u",
+    "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S10.m3u",
+    "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S4.m3u",
+    "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/Pocket_TV.m3u",
+    "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S13.m3u",
+    "https://raw.githubusercontent.com/Krishanuk009/IndTv/refs/heads/main/jtvplus3.m3u",
+    "https://raw.githubusercontent.com/Krishanuk009/IndTv/refs/heads/main/playlist.m3u",
+    "https://raw.githubusercontent.com/Diljan707/new/refs/heads/main/jio.m3u",
+    "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/vzy.m3u",
 ]
 
 MINE = "data/Entertainments.m3u"
+
+# Names that mean the SAME channel. Put as many names in a group as you need.
+# Add a group when you find another pair; delete a group to stop using it.
+# An empty list is fine. Spaces, capitals, "| Gmax" and "(...)" are ignored.
+ALIASES = [
+    ["Sony Entertainment Television HD", "SET HD"],
+    ["Sony Sports 3 Hindi", "Sony Ten 3 Hindi"],
+    ["Sony Sports 3 Hindi HD", "Sony Ten 3 HD Hindi"],
+    # ["Sony Sports 1", "Sony Ten 1"],
+]
 
 EXPIRY_MARGIN = 600         # treat a token as dead 10 min before its exp= time
 ADD_MISSING_TVG_ID = True   # copy tvg-id from the source into my entries that lack one
@@ -102,6 +112,32 @@ def norm_name(extinf):
 
 def norm_tvgname(extinf):
     return norm_text(attr(extinf, "tvg-name"))
+
+
+# ---- aliases ----
+
+def build_alias_index(groups):
+    idx = {}
+    for g in groups:
+        keys = {norm_text(n) for n in g if norm_text(n)}
+        for k in keys:
+            idx.setdefault(k, set()).update(keys)
+    return idx
+
+
+ALIAS_INDEX = build_alias_index(ALIASES)
+
+
+def variants_of(key):
+    """The key itself first, then every alias of it."""
+    if not key:
+        return []
+    return [key] + sorted(ALIAS_INDEX.get(key, set()) - {key})
+
+
+def canon(key):
+    """One shared key for all names of the same channel (used to keep copies apart)."""
+    return min(ALIAS_INDEX.get(key, {key}))
 
 
 def quality_tag(extinf):
@@ -389,6 +425,7 @@ def build_index(source_texts):
 
 def find_candidates(extinf, by_id, by_tvg, by_name):
     """Every entry for this channel from every source, tagged with a rank (0 = best match).
+    Alias matches rank half a step lower than the exact-name match of the same type.
     Returns ([(src_extinf, body, rank, how)], how_of_best)."""
     nk, tk, tid = norm_name(extinf), norm_tvgname(extinf), attr(extinf, "tvg-id")
     out, seen = [], set()
@@ -399,25 +436,57 @@ def find_candidates(extinf, by_id, by_tvg, by_name):
                 seen.add(tuple(b))
                 out.append((e, b, rank, how))
 
+    def add_with_aliases(index, key, rank, how):
+        for i, k in enumerate(variants_of(key)):
+            if i == 0:
+                add(index.get(k, []), rank, how)
+            else:
+                add(index.get(k, []), rank + 0.5, how + ", alias")
+
     if tk:
-        add(by_tvg.get(tk, []), 0, "tvg-name=tvg-name")
+        add_with_aliases(by_tvg, tk, 0, "tvg-name=tvg-name")
     if nk:
-        add(by_name.get(nk, []), 1, "name=name")
-        add(by_tvg.get(nk, []), 2, "name=tvg-name")
+        add_with_aliases(by_name, nk, 1, "name=name")
+        add_with_aliases(by_tvg, nk, 2, "name=tvg-name")
     if tk:
-        add(by_name.get(tk, []), 3, "tvg-name=name")
+        add_with_aliases(by_name, tk, 3, "tvg-name=name")
     if tid and tid.lower() in by_id:
         # ids can collide across playlists: require a similar name and the SAME quality tag
         mine_q = quality_tag(extinf)
+        mine_names = variants_of(nk) or [nk]
         add([(e, b) for e, b in by_id[tid.lower()]
              if quality_tag(e) == mine_q
-             and difflib.SequenceMatcher(None, nk, norm_name(e)).ratio() >= 0.6], 4, "tvg-id")
+             and max(difflib.SequenceMatcher(None, m, norm_name(e)).ratio()
+                     for m in mine_names) >= 0.6], 4, "tvg-id")
     out.sort(key=lambda c: c[2])
     return out, (out[0][3] if out else None)
 
 
 def usable(body):
     return not expired(body) and app_can_play(body)
+
+
+def best_of(lst):
+    # best match type first, then latest token expiry
+    return min(lst, key=lambda c: (c[2], -(expiry(c[1]) or 10 ** 12)))
+
+
+def choose(fresh, usable_all, state):
+    """Order of preference:
+         verified unused -> verified reused -> unverified unused -> unverified reused.
+    'unused' = not yet given to another copy of this channel in my file.
+    Unverified links are only taken when my own link is confirmed dead."""
+    pools = ((fresh, ""), (usable_all, ", reused link"))
+    for pool, tag in pools:
+        w = [c for c in pool if health(c[1]) is True]
+        if w:
+            return best_of(w), "verified" + tag
+    if state is False:
+        for pool, tag in pools:
+            u = [c for c in pool if health(c[1]) is None]
+            if u:
+                return best_of(u), "UNVERIFIED (blocked here, may work elsewhere)" + tag
+    return None, ""
 
 
 def update(mine_text, source_texts):
@@ -439,20 +508,17 @@ def update(mine_text, source_texts):
     print("step 2: testing %d source links for the dead channels..." % len({tuple(b) for b in need}))
     prefetch_health(need, "source links")
 
-    # Links already used by my entries of the same channel, so backups stay distinct.
+    # Links already used by my entries of the same channel (aliases count as the same
+    # channel), so backups stay distinct whenever the source has enough links.
     taken = {}
     for e, b in mine:
-        taken.setdefault(norm_name(e), set()).add(tuple(b))
-
-    def best_of(lst):
-        # best match type first, then latest token expiry
-        return min(lst, key=lambda c: (c[2], -(expiry(c[1]) or 10 ** 12)))
+        taken.setdefault(canon(norm_name(e)), set()).add(tuple(b))
 
     # Step 3: keep working entries, replace dead ones
     for block in mine:
         extinf, body = block
         name = display_name(extinf)
-        nkey = norm_name(extinf)
+        nkey = canon(norm_name(extinf))
         cands, _ = find_candidates(extinf, by_id, by_tvg, by_name)
 
         if ADD_MISSING_TVG_ID and cands and not attr(extinf, "tvg-id"):
@@ -470,20 +536,9 @@ def update(mine_text, source_texts):
             still_dead.append(name)
             continue
 
-        fresh = [c for c in cands
-                 if c[1] != body and tuple(c[1]) not in taken[nkey] and usable(c[1])]
-
-        # 1) a candidate that is verified working
-        working = [c for c in fresh if health(c[1]) is True]
-        best, kind = None, ""
-        if working:
-            best, kind = best_of(working), "verified"
-        # 2) none verified: if MY link is confirmed dead, automatically take the best
-        #    unverifiable candidate (401/403/451 here) - best match, newest expiry
-        elif state is False:
-            unv = [c for c in fresh if health(c[1]) is None]
-            if unv:
-                best, kind = best_of(unv), "UNVERIFIED (blocked here, may work elsewhere)"
+        usable_all = [c for c in cands if c[1] != body and usable(c[1])]
+        fresh = [c for c in usable_all if tuple(c[1]) not in taken[nkey]]
+        best, kind = choose(fresh, usable_all, state)
 
         if best:
             new = best[1]
@@ -494,10 +549,10 @@ def update(mine_text, source_texts):
             print("replaced [%s] (%s) from [%s]: %s  (was: %s)"
                   % (kind, best[3], src_of(new), name, reason(body)))
         else:
-            n_unv = sum(1 for c in fresh if health(c[1]) is None)
+            n_unv = sum(1 for c in usable_all if health(c[1]) is None)
             print("KEPT OLD LINK, no replacement in any source: %s  "
                   "(mine: %s | %d source links tried, %d unverifiable)"
-                  % (name, reason(body), len(fresh), n_unv))
+                  % (name, reason(body), len(usable_all), n_unv))
             still_dead.append(name)
 
     out = None
@@ -506,15 +561,13 @@ def update(mine_text, source_texts):
     return out, replaced, still_dead
 
 
-# def fetch(url):
-#     req = urllib.request.Request(url, headers={"User-Agent": UA})
-#     return urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "ignore")
 def fetch(src):
     if os.path.isfile(src):
         with open(src, encoding="utf-8", errors="ignore") as f:
             return f.read()
     req = urllib.request.Request(src, headers={"User-Agent": UA})
     return urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "ignore")
+
 
 def src_label(url):
     parts = url.split("/")
@@ -563,7 +616,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-
-
-
