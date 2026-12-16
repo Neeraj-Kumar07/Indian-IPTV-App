@@ -236,7 +236,7 @@ from sync import attr, display_name, norm_name, parse, url_of, app_can_play, MIN
 # ------------------------------------------------------------
 # SETTINGS
 # ------------------------------------------------------------
-FORCE_SOURCE = "https://raw.githubusercontent.com/sportlive18/nnn-pro/refs/heads/main/sony.m3u"
+FORCE_SOURCE = " https://raw.githubusercontent.com/Prtstream820894/Jio-tv-playlist/refs/heads/main/playlist.m3u"
 
 FORCE_CHANNELS = [
     # Sony
@@ -255,7 +255,7 @@ FORCE_CHANNELS = [
     "Star Sports 1 Hindi Digital", "Star Sports 3 Digital", "Star Sports Select 1 Digital", "Star Sports Select 2 Digital",
     "ESPN 1 AFRICA LIVE", "Star Sports Select HD2", "Star Sports Hindi 1", "Star Sports 2",
     "Star Sports Select HD1", "Star Sports 1", "Zee TV HD", "&Pictures HD", "&Tv HD", "Zee Action",
-    "Zee Anmol Cinema", "Zee Cinema HD", "Zee Classic",
+    "Zee Anmol Cinema", "Zee Cinema HD", "Zee Classic","Zee Talkies HD",
 
     # Entertainment
     "Savdhaan India: Crime 24/7", "Colors HD", "Colors Rishtey", "Colors Infinity HD",

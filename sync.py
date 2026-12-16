@@ -39,6 +39,8 @@ SOURCES = [
 "https://raw.githubusercontent.com/maybetv/Jo/refs/heads/main/playlist/Rexz.m3u",
     "https://raw.githubusercontent.com/omnixmain/willow-event/refs/heads/main/hotstar_channels_base.m3u",
     "https://raw.githubusercontent.com/Neeraj-Kumar07/Indian-IPTV-App/refs/heads/master/data/temp.m3u",
+    "https://raw.githubusercontent.com/sportlive18/nnn-pro/refs/heads/main/sony.m3u",
+    "https://raw.githubusercontent.com/Krishanuk009/IndTv/refs/heads/main/playlist.m3u",
 #     "https://raw.githubusercontent.com/sportlive18/sportlink-update/refs/heads/main/zio.m3u",
 #     "https://raw.githubusercontent.com/sportlive18/All-Playlist/refs/heads/main/Combined.m3u",
     "https://raw.githubusercontent.com/sportlive18/Sportlink-wtf/refs/heads/main/Sports.m3u",
