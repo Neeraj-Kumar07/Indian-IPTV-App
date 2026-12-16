@@ -66,7 +66,7 @@ ALIASES = [
     ["Sony Entertainment Television HD", "SET HD"],
     ["Sony Sports 3 Hindi", "Sony Ten 3 Hindi"],
     ["Sony Sports 3 Hindi HD", "Sony Ten 3 HD Hindi"],
-    # ["Sony Sports 1", "Sony Ten 1"],
+    ["Sony SAB HD", "Sony SAB"],
 ]
 
 EXPIRY_MARGIN = 600         # treat a token as dead 10 min before its exp= time
