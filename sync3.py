@@ -37,30 +37,27 @@ from concurrent.futures import ThreadPoolExecutor
 
 import requests
 
+
 SOURCES = [
-              "https://raw.githubusercontent.com/omnixmain/willow-event/refs/heads/main/fhd_auto.m3u",
-              "https://raw.githubusercontent.com/Prtstream820894/Jio-tv-playlist/refs/heads/main/playlist.m3u",
-              "https://raw.githubusercontent.com/Krishanuk009/IndTv/refs/heads/main/playlist.m3u",
-              "https://raw.githubusercontent.com/omnixmain/willow-event/refs/heads/main/hotstar_channels_base.m3u",
-              "https://raw.githubusercontent.com/Neeraj-Kumar07/Indian-IPTV-App/refs/heads/master/data/temp.m3u",
-              "https://raw.githubusercontent.com/sportlive18/sportlink-update/refs/heads/main/zio.m3u",
-              "https://raw.githubusercontent.com/sportlive18/All-Playlist/refs/heads/main/Combined.m3u",
-              "https://raw.githubusercontent.com/sportlive18/Sportlink-wtf/refs/heads/main/Sports.m3u",
-              "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S12.m3u",
-              "https://raw.githubusercontent.com/sportlive18/Sonyliv-Playlist-Autoupdate/refs/heads/main/sony.m3u",
-              "https://raw.githubusercontent.com/Diljan707/new/refs/heads/main/playlist.m3u",
-              "https://raw.githubusercontent.com/Krishanuk009/IndTv/refs/heads/main/jtvplus3.m3u",
-                  "https://raw.githubusercontent.com/Rajaghosh0007/RajaIPTV/main/jtv.m3u",
-                  "https://raw.githubusercontent.com/Prtstream820894/Liv/refs/heads/main/new_sony.m3u",
-                  "https://raw.githubusercontent.com/sportlive18/nnn-pro/refs/heads/main/sony.m3u",
-                  "https://raw.githubusercontent.com/Prtstream820894/Api/a2a65a0619b7e681c9761c393038b936c55b3e8c/jtv_my.txt",
-                  "https://raw.githubusercontent.com/Diljan707/new/refs/heads/main/master_playlist.m3u",
-                  "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/jioplaylist.m3u",
-                  "https://raw.githubusercontent.com/Babuperumana/IN_IptV/refs/heads/main/jtvplus3.m3u",
-                  "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/jtv_my.txt",
-                  "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/worl.txt",
-                  "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/world.m3u",
-          ]
+    "https://raw.githubusercontent.com/Neeraj-Kumar07/Indian-IPTV-App/refs/heads/master/data/temp.m3u",                 # 32
+    "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/jioplaylist.m3u",                            # 17
+    "https://raw.githubusercontent.com/Rajaghosh0007/RajaIPTV/main/jtv.m3u",                                            # 17
+    "https://raw.githubusercontent.com/Prtstream820894/Api/a2a65a0619b7e681c9761c393038b936c55b3e8c/jtv_my.txt",        # 15
+    "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/jtv_my.txt",                                 # 15
+    "https://raw.githubusercontent.com/Diljan707/new/refs/heads/main/playlist.m3u",                                     # 14
+    "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S10.m3u",                # 24
+    "https://raw.githubusercontent.com/Prtstream820894/Jio-tv-playlist/refs/heads/main/playlist.m3u",                   # 11
+    "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/vzy.m3u",                                      # 11
+    "https://raw.githubusercontent.com/Krishanuk009/IndTv/refs/heads/main/playlist.m3u",                                # 7
+    "https://raw.githubusercontent.com/sportlive18/nnn-pro/refs/heads/main/sony.m3u",                                   # 6
+    "https://raw.githubusercontent.com/sportlive18/Sonyliv-Playlist-Autoupdate/refs/heads/main/sony.m3u",               # 6
+    "https://raw.githubusercontent.com/Krishanuk009/IndTv/refs/heads/main/jtvplus3.m3u",                                # 2
+    "https://raw.githubusercontent.com/Babuperumana/IN_IptV/refs/heads/main/jtvplus3.m3u",                              # 2
+    "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S6.m3u",                 # 2
+    "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S12.m3u",                # 2
+    "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/world.txt",                                  # 1
+    "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/world.m3u",                                  # 1
+]
 
 MINE = "data/Entertainments.m3u"
 

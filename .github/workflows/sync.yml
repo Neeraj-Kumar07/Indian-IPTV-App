@@ -123,7 +123,7 @@ jobs:
           MAX_WORKERS: "8"
 
       # 2) overwrite link details for channels found in the source (no checking)
-#      - run: python3 sync3.py
+      - run: python3 sync3.py
 #      - run: python3 sync4.py
 
 
