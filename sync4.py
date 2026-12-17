@@ -37,7 +37,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 import requests
 
-SOURCES = ["https://raw.githubusercontent.com/Prtstream820894/Jio-tv-playlist/refs/heads/main/playlist.m3u",
+SOURCES = ["https://raw.githubusercontent.com/sportlive18/nnn-pro/refs/heads/main/sony.m3u",
 #               "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/world.txt",
 #               "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/Sport_S3.m3u",
 #               "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S1.m3u",
