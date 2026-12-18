@@ -36,6 +36,7 @@ import requests
 
 SOURCES = [
               "https://raw.githubusercontent.com/omnixmain/willow-event/refs/heads/main/fhd_auto.m3u",
+              " https://raw.githubusercontent.com/Diljan707/sony-hls/refs/heads/main/all_sony_live_tokens.m3u",
               "https://raw.githubusercontent.com/omnixmain/willow-event/refs/heads/main/hotstar_channels_base.m3u",
               "https://raw.githubusercontent.com/maybetv/Jo/refs/heads/main/playlist/Rexz.m3u",
               "https://raw.githubusercontent.com/Neeraj-Kumar07/Indian-IPTV-App/refs/heads/master/data/temp.m3u",
