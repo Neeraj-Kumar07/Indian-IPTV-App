@@ -65,10 +65,10 @@ MINE = "data/Entertainments.m3u"
 # Add a group when you find another pair; delete a group to stop using it.
 # An empty list is fine. Spaces, capitals, "| Gmax" and "(...)" are ignored.
 ALIASES = [
-    ["Sony Entertainment Television HD", "SET HD"],
+    ["Sony Entertainment Television HD", "SET HD", "SONY HD"],
     ["Sony Sports 3 Hindi", "Sony Ten 3 Hindi"],
     ["Sony Sports 3 Hindi HD", "Sony Ten 3 HD Hindi"],
-    ["Sony SAB HD", "Sony SAB"],
+    ["Sony SAB HD", "Sony SAB", "SAB HD"],
 ]
 
 EXPIRY_MARGIN = 600         # treat a token as dead 10 min before its exp= time
