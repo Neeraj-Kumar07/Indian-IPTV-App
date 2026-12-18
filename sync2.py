@@ -236,7 +236,7 @@ from sync import attr, display_name, norm_name, parse, url_of, app_can_play, MIN
 # ------------------------------------------------------------
 # SETTINGS
 # ------------------------------------------------------------
-FORCE_SOURCE = " https://raw.githubusercontent.com/Prtstream820894/Jio-tv-playlist/refs/heads/main/playlist.m3u"
+FORCE_SOURCE = " https://raw.githubusercontent.com/sportlive18/nnn-pro/56a589e2b3ae13a16bccb900f0fa6bb351726b1e/sony.m3u"
 
 FORCE_CHANNELS = [
     # Sony
@@ -271,10 +271,10 @@ FORCE_CHANNELS = [
 # Names that mean the same channel. Put as many names in a group as you need.
 # Add a new group when you find another pair; delete a group to stop using it.
 ALIASES = [
-    ["Sony Entertainment Television HD", "SET HD"],
-    ["Sony Sports 3 Hindi", "Sony Ten 3 Hindi"],
-    ["Sony Sports 3 Hindi HD", "Sony Ten 3 HD Hindi"],
-    # ["Sony Sports 1", "Sony Ten 1"],
+    ["Sony Entertainment Television HD", "SET HD", "SONY HD"],
+    ["Sony Sports 3 Hindi", "Sony Ten 3 Hindi","SONY TEN 3"],
+    ["Sony Sports 3 Hindi HD", "Sony Ten 3 HD Hindi", "SONY TEN 3 HD"],
+    ["Sony SAB HD", "Sony SAB", "SAB HD"],
 ]
 
 ONLY_CLEARKEY = True     # skip source links the app cannot play (Widevine/PlayReady)
