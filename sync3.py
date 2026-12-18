@@ -39,6 +39,7 @@ import requests
 
 
 SOURCES = [
+" https://raw.githubusercontent.com/Diljan707/Automated-/refs/heads/main/JioTV_Auto.m3u8",
     "https://raw.githubusercontent.com/Neeraj-Kumar07/Indian-IPTV-App/refs/heads/master/data/temp.m3u",                 # 32
     "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/jioplaylist.m3u",                            # 17
     "https://raw.githubusercontent.com/Rajaghosh0007/RajaIPTV/main/jtv.m3u",                                            # 17
@@ -66,8 +67,8 @@ MINE = "data/Entertainments.m3u"
 # An empty list is fine. Spaces, capitals, "| Gmax" and "(...)" are ignored.
 ALIASES = [
     ["Sony Entertainment Television HD", "SET HD", "SONY HD"],
-    ["Sony Sports 3 Hindi", "Sony Ten 3 Hindi"],
-    ["Sony Sports 3 Hindi HD", "Sony Ten 3 HD Hindi"],
+    ["Sony Sports 3 Hindi", "Sony Ten 3 Hindi","SONY TEN 3"],
+    ["Sony Sports 3 Hindi HD", "Sony Ten 3 HD Hindi", "SONY TEN 3 HD"],
     ["Sony SAB HD", "Sony SAB", "SAB HD"],
 ]
 
