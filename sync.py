@@ -60,6 +60,7 @@ SOURCES = [
               "https://raw.githubusercontent.com/Diljan707/new/refs/heads/main/master_playlist.m3u",
               "https://raw.githubusercontent.com/Diljan707/new/refs/heads/main/jio.m3u",
               "https://raw.githubusercontent.com/Rajaghosh0007/RajaIPTV/main/jtv.m3u",
+              "https://raw.githubusercontent.com/Krishanuk009/555/refs/heads/main/playlists/Star2.m3u",
               "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/vzy.m3u",
               "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S1.m3u",
               "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S2.m3u",
