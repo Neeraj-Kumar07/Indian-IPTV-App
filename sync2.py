@@ -236,7 +236,7 @@ from sync import attr, display_name, norm_name, parse, url_of, app_can_play, MIN
 # ------------------------------------------------------------
 # SETTINGS
 # ------------------------------------------------------------
-FORCE_SOURCE = " https://raw.githubusercontent.com/sportlive18/nnn-pro/56a589e2b3ae13a16bccb900f0fa6bb351726b1e/sony.m3u"
+FORCE_SOURCE = "https://raw.githubusercontent.com/Diljan707/sony-hls/refs/heads/main/all_sony_live_tokens.m3u"
 
 FORCE_CHANNELS = [
     # Sony
