@@ -37,28 +37,8 @@ from concurrent.futures import ThreadPoolExecutor
 
 import requests
 
-SOURCES = ["https://raw.githubusercontent.com/sportlive18/nnn-pro/refs/heads/main/sony.m3u",
-#               "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/world.txt",
-#               "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/Sport_S3.m3u",
-#               "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S1.m3u",
-#               "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S10.m3u",
-#               "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S4.m3u",
-#               "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/Pocket_TV.m3u",
-#               "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S13.m3u",
-#               "https://raw.githubusercontent.com/Diljan707/new/refs/heads/main/jio.m3u",
-#               "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/vzy.m3u",
-#               "https://raw.githubusercontent.com/maybetv/Jo/refs/heads/main/playlist/Rexz.m3u",
-#               "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/digital.m3u",
-#                   "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S11.m3u",
-#                   "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S2.m3u",
-#                   "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S3.m3u",
-#                   "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S5.m3u",
-#                   "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S6.m3u",
-#                   "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S7.m3u",
-#                   "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S8.m3u",
-#                   "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/JioTV_S9.m3u",
-#                   "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/Sport_S2.m3u",
-#                   "https://raw.githubusercontent.com/purupc00-dev/Gmax-JioTV/refs/heads/main/Playlists/Sport_S1.m3u",
+SOURCES = ["https://raw.githubusercontent.com/Diljan707/sony-hls/refs/heads/main/all_sony_live_tokens.m3u",
+"https://raw.githubusercontent.com/sportlive18/nnn-pro/refs/heads/main/sony.m3u",
           ]
 
 MINE = "data/Entertainments.m3u"
@@ -67,12 +47,10 @@ MINE = "data/Entertainments.m3u"
 # Add a group when you find another pair; delete a group to stop using it.
 # An empty list is fine. Spaces, capitals, "| Gmax" and "(...)" are ignored.
 ALIASES = [
-    ["Sony Entertainment Television HD", "SET HD"],
-    ["Sony Entertainment Television", "SET"],
-    ["Sony Sports 3 Hindi", "Sony Ten 3 Hindi"],
-    ["Sony Sports 3 Hindi HD", "Sony Ten 3 HD Hindi"],
-    # ["Sony Sports 1", "Sony Ten 1"],
-    ["Sony SAB HD", "Sony SAB"],
+    ["Sony Entertainment Television HD", "SET HD", "SONY HD"],
+    ["Sony Sports 3 Hindi", "Sony Ten 3 Hindi","SONY TEN 3"],
+    ["Sony Sports 3 Hindi HD", "Sony Ten 3 HD Hindi", "SONY TEN 3 HD"],
+    ["Sony SAB HD", "Sony SAB", "SAB HD"],
 ]
 
 EXPIRY_MARGIN = 600         # treat a token as dead 10 min before its exp= time
