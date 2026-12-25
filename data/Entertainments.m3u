@@ -78,11 +78,20 @@ http://38.96.178.205/SONYHD/index.m3u8
 #EXTINF:-1 tvg-id="1396" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_HD.png" group-title="Entertainment",SET HD
 http://38.96.178.205/SONYHD/index.m3u8
 #EXTINF:-1 tvg-id="471" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonySAB.png" group-title="Entertainment",Sony SAB HD
-https://dishmt.slivcdn.com/hls/live/2011749/SABHD/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://la.drmlive.net/tp/sliv-sab.m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://la.drmlive.net/tp/sling_ck?id=1521
 #EXTINF:-1 tvg-id="154" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_SAB.png" group-title="Entertainment",Sony SAB
-https://dishmt.slivcdn.com/hls/live/2011749/SABHD/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=154
+https://jt.drmlive.net/jiotvplus/154.mpd
 #EXTINF:-1 tvg-id="154" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_SAB.png" group-title="Entertainment",Sony SAB
-https://dishmt.slivcdn.com/hls/live/2011749/SABHD/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ba4d9b38517552de9654d3652d27933b:31e7cbf3d289d3116386457ed8bac3a2
+#EXTVLCOPT:http-user-agent=TiviMate/5.1.0
+#EXTHTTP:{"cookie":"","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/Sony_SAB_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="474" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyPAL.png" group-title="Entertainment",Sony Pal
 https://vt-ip.vodep39240327.workers.dev/1824.m3u8
 #EXTINF:-1 tvg-id="1393" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyWAH.png" group-title="Entertainment",Sony Wah
@@ -160,7 +169,9 @@ https://jt.drmlive.net/jiotvplus/1125.mpd
 #KODIPROP:inputstream.adaptive.license_key=39b5c756c18355d9978fe6c6311b4891:3aaa7efc64f9b81b91512d1af2c56e3c
 https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Gold_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 group-title="Movies" tvg-id="1136" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Utsav_Movies.png",Star Utsav Movies
-https://vt-ip.vodep39240327.workers.dev/1771.m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=1136
+https://jt.drmlive.net/jiotvplus/1136.mpd
 #EXTINF:-1 tvg-id="3096" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_2_HD.png" group-title="Movies",Star Gold 2 HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69d36c78eb11569493ce7ac00d9d6e87:5121c719b63f0442e423db860b8c517f
@@ -235,15 +246,19 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Cinema_HD/dash/Zee_Cinema_H
 #KODIPROP:inputstream.adaptive.license_key=db96483900762e233aa7830457a0d310:20f392e5a1021be68fc32bcdb9ec3ad4
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5106/default_ott.mpd
 #EXTINF:-1 tvg-id="476" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyMAX.png" group-title="Movies",Sony Max HD
-https://dishmt.slivcdn.com/hls/live/2011670/SonyMaxhd/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://la.drmlive.net/tp/sliv-maxhd.m3u8
 #EXTINF:-1 tvg-id="289" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Max_SD.png" group-title="Movies",Sony Max
-https://dishmt.slivcdn.com/hls/live/2011745/SonyMaxSD/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://la.drmlive.net/tp/sliv-max.m3u8
 #EXTINF:-1 tvg-id="289" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Max_SD.png" group-title="Movies",Sony Max
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f1a9ad219693cb276fb3c814a6498b86:0da205da04f49bc77d87db8f4362b777
 https://ev-eu-hw-fast-mpd.starzplayarabia.com/Sony_Max/dash/drm/index.mpd
 #EXTINF:-1 tvg-id="476" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyMAX.png" group-title="Movies",Sony Max HD
-https://dishmt.slivcdn.com/hls/live/2011670/SonyMaxhd/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=476
+https://jt.drmlive.net/jiotvplus/476.mpd
 #EXTINF:-1 tvg-name="Star Sports 1 Hindi Digital " tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8867/1782284658867-h.jpg" group-title="Sports", Star Sports 1 Hindi Digital 
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -518,7 +533,7 @@ https://jiotvmblive.cdn.jio.com//bpk-tv/StarSports2Hin_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6db939e9fcb85848ab18dfa91eb5223a:65b4a7923862432104100e2175828879,513b5df05a89595e986e0fe0986ca3ab:e3118d07077adbb3a4cd5c95317d466d,c3979623aa1156859f2e297c283cbfdf:29305b1592a068475c9aebc45b634f1e,422c87736b9253f6800ade9cc928d2e8:2ff398166b9c1998b8ed24e3ced4a2c6,e5b31afe99f05670b295204b4ca4a344:8c69cea675f4245289027b7c6d42e0df
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.0 (Linux;Android 16) ExoPlayerLib/2.11.7
-#EXTHTTP:{"cookie":"__hdnea__=st=1798210924~exp=1798232524~acl=/*~hmac=1bb5eae806f67ecb8732fc96f47d7548e8a4f4be06d393c6dfc71eccd8b7d6fe"}
+#EXTHTTP:{"cookie":"__hdnea__=st=1798221714~exp=1798243314~acl=/*~hmac=1bec652fc243f3c65c0d0d6c705a240df9c4fa137b2bd968e0e31526259a114a"}
 https://jiotvbpkmob.cdn.jio.com/bpk-tv/StarSports2Hin_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1106" tvg-logo="https://img.media.jio.com/tvpimages/76/32/301981_1749665664018_l_medium.jpg" group-title="Sports",Star Sports 1 HD
 http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/302025.m3u8
@@ -537,17 +552,25 @@ https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_HD2_BTS/WDVLive/index.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=1141
 https://jt.drmlive.net/jiotvplus/1141.mpd
 #EXTINF:-1 tvg-id="892" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten3_HD.png" group-title="Sports",Sony Ten 3 HD Hindi
-https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=892
+https://jt.drmlive.net/jiotvplus/892.mpd
 #EXTINF:-1 tvg-id="524" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten_3.png" group-title="Sports",Sony Ten 3 Hindi
-https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=524
+https://jt.drmlive.net/jiotvplus/524.mpd
 #EXTINF:-1 tvg-id="162" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten_HD.png" group-title="Sports",Sony Ten 1 HD
-https://dishmt.slivcdn.com/hls/live/2011747/TEN1HD/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://la.drmlive.net/tp/sliv-ten1hd.m3u8
 #EXTINF:-1 tvg-id="514" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten_1.png" group-title="Sports",Sony Ten 1
-https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://la.drmlive.net/tp/sliv-ten1.m3u8
 #EXTINF:-1 tvg-id="891" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten2_HD.png" group-title="Sports",Sony Ten 2 HD
-https://dishmt.slivcdn.com/hls/live/2020434/TEN2HD/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://la.drmlive.net/tp/sliv-ten2hd.m3u8
 #EXTINF:-1 tvg-id="523" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten_2.png" group-title="Sports",Sony Ten 2
-https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://la.drmlive.net/tp/sliv-ten2.m3u8
 #EXTINF:-1 tvg-id="1998" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/StarSportsKhel.png" group-title="Sports",Star Sports Khel
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=1998
@@ -558,9 +581,11 @@ https://jt.drmlive.net/jiotvplus/1998.mpd
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd|Cookie="hdntl=exp=1797576834~acl=%2f*~id=b9340438ec6ecd8cd0543e8c81cca4ca~data=hdntl~hmac=c1e73931a930b54b0d979efed512e03cb734d61ebb27aca0ff822aa9bb961384"
 #EXTINF:-1 tvg-id="155" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Six_HD.png" group-title="Sports",Sony Ten 5 HD
-https://dishmt.slivcdn.com/hls/live/2020593/SONYSIXHD/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://la.drmlive.net/tp/sliv-ten5hd.m3u8
 #EXTINF:-1 tvg-id="525" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Six_SD.png" group-title="Sports",Sony Ten 5
-https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://la.drmlive.net/tp/sliv-ten5.m3u8
 #EXTINF:-1 tvg-id="889" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jio_Sports.png" group-title="Sports",Jio Sports HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -586,10 +611,7 @@ https://jt.drmlive.net/jiotvplus/279.mpd
 #EXTHTTP:{"cookie":"","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ColorsRishtey_BTS/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1143" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Utsav.png" group-title="Entertainment",Star Utsav
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://onekey.virey40690.workers.dev/key/1143
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Utsav_BTS/WDVLive/index.mpd?__hdnea__%3Dst%3D1798166738~exp%3D1798188338~acl%3D%2Fbpk-tv%2FStar_Utsav_BTS%2FWDVLive%2F*~hmac%3D745b30c6d294ff41cec5339af860c99c25630c1ab34dac5b4488220f6db58011
+https://vt-ip.vodep39240327.workers.dev/1770.m3u8
 #EXTINF:-1 tvg-id="473" tvg-chno="125" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00260HWS.png?lock=720x540" group-title="Entertainment",Anmol TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -745,9 +767,7 @@ https://jiotvpllive.cdn.jio.com/bpk-tv/Darshan_24_BTS/WDVLive/index.mpd
 #EXTVLCOPT:http-user-agent=Virat
 https://jiotvmblive.cdn.jio.com/bpk-tv/Jinvani_TV_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="601" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ishwar_TV.png" group-title="Devotional",Ishwar TV
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=601
-https://jt.drmlive.net/jiotvplus/601.mpd
+https://vt-ip.vodep39240327.workers.dev/530.m3u8
 #EXTINF:-1 tvg-id="602" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Paras_tv.png" group-title="Devotional",Paras tv
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1437,12 +1457,16 @@ https://jt.drmlive.net/jiotvplus/1114.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=316a850df3d255f5b50774ad9bd866d5:5eeecf6e04f9c35dd643413a5cc2803a,10d767c31e345c6eaf6c94e0ad97d8ea:74fe513c41130c0ed718ee8a8cd81838,624240a69ddb5fea896e9d2e8eb36af4:69f8b4b75e6f2a05c4b30e5c05f6d30d,d729ef1dd8ce50b1ae8eca2b8d1bc356:87d8028b5392e03d443f8ce140c9a013,1bbc79c73c335dd9be1fdaba263cacf8:88952c834bf92ddfd1f3d40212bf42e0
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.0 (Linux;Android 16) ExoPlayerLib/2.11.7
-#EXTHTTP:{"cookie":"__hdnea__=st=1798210924~exp=1798232524~acl=/*~hmac=1bb5eae806f67ecb8732fc96f47d7548e8a4f4be06d393c6dfc71eccd8b7d6fe"}
+#EXTHTTP:{"cookie":"__hdnea__=st=1798221714~exp=1798243314~acl=/*~hmac=1bec652fc243f3c65c0d0d6c705a240df9c4fa137b2bd968e0e31526259a114a"}
 https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_2_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="155" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Six_HD.png" group-title="Sports",Sony Ten 5 HD
-https://dishmt.slivcdn.com/hls/live/2020593/SONYSIXHD/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=155
+https://jt.drmlive.net/jiotvplus/155.mpd
 #EXTINF:-1 tvg-id="525" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Six_SD.png" group-title="Sports",Sony Ten 5
-https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=525
+https://jt.drmlive.net/jiotvplus/525.mpd
 #EXTINF:-1 tvg-id="1998" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/StarSportsKhel.png" group-title="Sports",Star Sports Khel
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://sonyliv.yashnemade12250.workers.dev/key/1998
@@ -1456,13 +1480,27 @@ https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsKhel_BTS/WDVLive/index.mpd
 #EXTHTTP:{"cookie":"","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_HD2_BTS/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="524" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten_3.png" group-title="Sports",Sony Ten 3 Hindi
-https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sonyliv.yashnemade12250.workers.dev/key/524
+#EXTVLCOPT:http-user-agent=TiviMate/5.1.0
+#EXTHTTP:{"cookie":"","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+https://jiotvpllive.cdn.jio.com/bpk-tv/Ten_3_BTS/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="514" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten_1.png" group-title="Sports",Sony Ten 1
-https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=514
+https://jt.drmlive.net/jiotvplus/514.mpd
 #EXTINF:-1 tvg-id="892" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten3_HD.png" group-title="Sports",Sony Ten 3 HD Hindi
-https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sonyliv.yashnemade12250.workers.dev/key/892
+#EXTVLCOPT:http-user-agent=TiviMate/5.1.0
+#EXTHTTP:{"cookie":"","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen3HinHDSTB_BTS/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="523" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten_2.png" group-title="Sports",Sony Ten 2
-https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://sonyliv.yashnemade12250.workers.dev/key/523
+#EXTVLCOPT:http-user-agent=TiviMate/5.1.0
+#EXTHTTP:{"cookie":"","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+https://jiotvpllive.cdn.jio.com/bpk-tv/Ten_2_BTS/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="162" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyLIV_Sports_1.png" group-title="Sports",Sony LIV Sports 1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1480,7 +1518,11 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/SonyLIV_Sports_1_MOB/WDVLive/index.mpd
 #EXTHTTP:{"Origin": "https://www.jiotv.com/", "Referer": "https://www.jiotv.com/"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/SonyLIV_Sports_2_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3374" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyLIV_Sports_3.png" group-title="Sports",Sony LIV Sports 3
-https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/hdntl=exp=1798230603~acl=%2f*~id=83862397052350755674871276529047~data=hdntl~hmac=9f12b1d543ee38ee9073e6fed5bbd5d0cffbf25ed8b63d1de6b6329a4ccf7a22/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABL0i5rAAAAAIuX0zkuUiJ9L1GP+C3WAQdynAI3w1VOjep5Yv+9Al34FUrN3Z47OM+3T7%2fFz16E5%2fxJF7AHsYRS&aka_media_format_type=hls
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3afa887864e6545aa006db21aeb39054:6b8cce271f3cd923d0df32d45b44f6df
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 15) ExoPlayerLib/2.11.6
+#EXTHTTP:{"Cookie":"__hdnea__=st=1768956686~exp=1869043086~acl=/*~hmac="}
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyLIV_Sports_3_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3399" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyLIV_Sports_5.png" group-title="Sports",Sony LIV Sports 5
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1506,7 +1548,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bollywood/dash/Zee_Bollywoo
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9783e09aa8f0570a81795cd372b1cf28:2a84dbd487f52502386379d7b0c1b0f8,7bba11e6af4e5a0f98c3aa02827fd347:f944e15a98baeb57cc4d56b0b83cf075,4c8827aa2c3b5efc8bba4dbc47db3648:2417993e41b8bdac6f209c1b651d5e0e,6cf359685b965c01af08ee6e91c7f99f:9f72a7b58f80a401a05e4b4e67f3d20e,42b06a3e642353ccb148ea2e0388d4fa:c435ed1c43b15d052beeea4fc5799675
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.0 (Linux;Android 16) ExoPlayerLib/2.11.7
-#EXTHTTP:{"cookie":"__hdnea__=st=1798210924~exp=1798232524~acl=/*~hmac=1bb5eae806f67ecb8732fc96f47d7548e8a4f4be06d393c6dfc71eccd8b7d6fe"}
+#EXTHTTP:{"cookie":"__hdnea__=st=1798221714~exp=1798243314~acl=/*~hmac=1bec652fc243f3c65c0d0d6c705a240df9c4fa137b2bd968e0e31526259a114a"}
 https://jiotvbpkmob.cdn.jio.com/bpk-tv/StarSportsHD2Hin_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="488" tvg-chno="310" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022K5ZV.png?lock=720x540" group-title="Movies",Zee Action
 https://vt-ip.vodep39240327.workers.dev/450.m3u8
