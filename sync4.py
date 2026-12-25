@@ -39,6 +39,7 @@ import requests
 
 SOURCES = ["https://raw.githubusercontent.com/Diljan707/sony-hls/refs/heads/main/all_sony_live_tokens.m3u",
 "https://raw.githubusercontent.com/sportlive18/nnn-pro/refs/heads/main/sony.m3u",
+"https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/vzy.m3u",
           ]
 
 MINE = "data/Entertainments.m3u"
@@ -49,8 +50,10 @@ MINE = "data/Entertainments.m3u"
 ALIASES = [
     ["Sony Entertainment Television HD", "SET HD", "SONY HD"],
     ["Sony Sports 3 Hindi", "Sony Ten 3 Hindi","SONY TEN 3"],
-    ["Sony Sports 3 Hindi HD", "Sony Ten 3 HD Hindi", "SONY TEN 3 HD"],
+    ["Sony Sports 3 Hindi HD", "Sony Ten 3 HD Hindi", "SONY TEN 3 HD","Sony LIV Sports 3"],
     ["Sony SAB HD", "Sony SAB", "SAB HD"],
+    ["&TV","&TV HD"],
+    ["Zee TV HD", "Zee TV"],
 ]
 
 EXPIRY_MARGIN = 600         # treat a token as dead 10 min before its exp= time

@@ -236,7 +236,7 @@ from sync import attr, display_name, norm_name, parse, url_of, app_can_play, MIN
 # ------------------------------------------------------------
 # SETTINGS
 # ------------------------------------------------------------
-FORCE_SOURCE = "https://raw.githubusercontent.com/Diljan707/sony-hls/refs/heads/main/all_sony_live_tokens.m3u"
+FORCE_SOURCE = "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/vzy.m3u"
 
 FORCE_CHANNELS = [
     # Sony
