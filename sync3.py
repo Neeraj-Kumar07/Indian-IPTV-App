@@ -39,6 +39,9 @@ import requests
 
 
 SOURCES = [
+"https://raw.githubusercontent.com/Diljan707/sony-hls/refs/heads/main/all_sony_live_tokens.m3u",
+"https://raw.githubusercontent.com/sportlive18/nnn-pro/refs/heads/main/sony.m3u",
+"https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/vzy.m3u",
 " https://raw.githubusercontent.com/Diljan707/Automated-/refs/heads/main/JioTV_Auto.m3u8",
     "https://raw.githubusercontent.com/Neeraj-Kumar07/Indian-IPTV-App/refs/heads/master/data/temp.m3u",                 # 32
     "https://raw.githubusercontent.com/Prtstream820894/Api/refs/heads/main/jioplaylist.m3u",                            # 17
