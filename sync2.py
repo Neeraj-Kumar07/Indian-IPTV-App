@@ -236,7 +236,7 @@ from sync import attr, display_name, norm_name, parse, url_of, app_can_play, MIN
 # ------------------------------------------------------------
 # SETTINGS
 # ------------------------------------------------------------
-FORCE_SOURCE = "https://raw.githubusercontent.com/sovandey/SA-TV_Mobile_version_onlineplaylist/refs/heads/main/playlist/channels.m3u"
+FORCE_SOURCE = "https://raw.githubusercontent.com/Avijeet72/my-playlist/2d00d43072f37d9baa9a50942314cc6654e9d863/JIO%20DRM%20LIVE.m3u"
 
 FORCE_CHANNELS = [
     # Sony
