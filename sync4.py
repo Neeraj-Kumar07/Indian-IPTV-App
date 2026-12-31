@@ -37,7 +37,8 @@ from concurrent.futures import ThreadPoolExecutor
 
 import requests
 
-SOURCES = ["https://raw.githubusercontent.com/Diljan707/sony-hls/refs/heads/main/all_sony_live_tokens.m3u",
+SOURCES = [ "https://raw.githubusercontent.com/sovandey/SA-TV_Mobile_version_onlineplaylist/refs/heads/main/playlist/channels.m3u",
+"https://raw.githubusercontent.com/Diljan707/sony-hls/refs/heads/main/all_sony_live_tokens.m3u",
 "https://raw.githubusercontent.com/sportlive18/nnn-pro/refs/heads/main/sony.m3u",
 "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/vzy.m3u",
           ]
