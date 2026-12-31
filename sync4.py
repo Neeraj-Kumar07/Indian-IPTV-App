@@ -38,12 +38,12 @@ from concurrent.futures import ThreadPoolExecutor
 import requests
 
 SOURCES = [ "https://raw.githubusercontent.com/hmraju/TV/fdce1eae13f76d0d83d5e6339d6bc90c7c8d4e1a/AFIF%20IPTV-ESP.m3u",
-# "https://raw.githubusercontent.com/mohid100/tuhin/refs/heads/main/C",
+"https://raw.githubusercontent.com/mohid100/tuhin/refs/heads/main/C",
 
-# "https://raw.githubusercontent.com/sovandey/SA-TV_Mobile_version_onlineplaylist/refs/heads/main/playlist/channels.m3u",
-# "https://raw.githubusercontent.com/Diljan707/sony-hls/refs/heads/main/all_sony_live_tokens.m3u",
-# "https://raw.githubusercontent.com/sportlive18/nnn-pro/refs/heads/main/sony.m3u",
-# "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/vzy.m3u",
+"https://raw.githubusercontent.com/sovandey/SA-TV_Mobile_version_onlineplaylist/refs/heads/main/playlist/channels.m3u",
+"https://raw.githubusercontent.com/Diljan707/sony-hls/refs/heads/main/all_sony_live_tokens.m3u",
+"https://raw.githubusercontent.com/sportlive18/nnn-pro/refs/heads/main/sony.m3u",
+"https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/vzy.m3u",
           ]
 
 MINE = "data/Entertainments.m3u"
@@ -52,11 +52,11 @@ MINE = "data/Entertainments.m3u"
 # Add a group when you find another pair; delete a group to stop using it.
 # An empty list is fine. Spaces, capitals, "| Gmax" and "(...)" are ignored.
 ALIASES = [
-    ["Sony Entertainment Television HD", "SET HD", "SONY HD"],
+#     ["Sony Entertainment Television HD", "SET HD", "SONY HD"],
     ["Sony Sports 3 Hindi", "Sony Ten 3 Hindi","SONY TEN 3"],
     ["Sony Sports 3 Hindi HD", "Sony Ten 3 HD Hindi", "SONY TEN 3 HD","Sony LIV Sports 3"],
-    ["Sony SAB HD", "Sony SAB", "SAB HD"],
-    ["&TV","&TV HD"],
+#     ["Sony SAB HD", "Sony SAB", "SAB HD"],
+#     ["&TV","&TV HD"],
     ["Zee TV HD", "Zee TV"],
 ]
 
